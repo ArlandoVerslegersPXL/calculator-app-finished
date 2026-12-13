@@ -20,3 +20,6 @@ jobs:
 
       - name: Bundle code into a zip
         run: zip -r app-bundle.zip .
+        
+      - name: run unit tests and create report
+        run: npm test > testReport.txt
