@@ -27,5 +27,5 @@ jobs:
       - name: run unit tests and create report
         run: npm test > testReport.txt
         
-      - name: show report
-        run: cat testReport.txt
+      - name: Better Test Reports Action
+        uses: mridang/action-test-reporter@v3.0.2
