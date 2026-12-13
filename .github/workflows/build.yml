@@ -1,4 +1,4 @@
-name: Dependencies Example
+name: Build Example
 on: 
   workflow_dispatch:
 
@@ -17,3 +17,6 @@ jobs:
           
       - name: show listing and contents of the directories out to the runner
         run: ls -alhR
+
+      - name: Bundle code into a zip
+        run: zip -r app-bundle.zip
