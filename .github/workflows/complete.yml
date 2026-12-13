@@ -25,9 +25,9 @@ jobs:
         run: zip -r app-bundle.zip .
         
       - name: run unit tests and create report
-        run: npm test > testReport.txt
+        run: npm test  -- --coverage
         
       - name: Better Test Reports Action
         uses: mridang/action-test-reporter@v3.0.2
         with:
-          results-path: test-results.json
+          coverage-path: "**/lcov.info"
