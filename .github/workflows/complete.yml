@@ -15,6 +15,9 @@ jobs:
         with:
           node-version: '14'
           
+      - name: install dependencies
+        run: npm install
+          
       - name: show listing and contents of the directories out to the runner
         run: ls -alhR
 
@@ -23,3 +26,6 @@ jobs:
         
       - name: run unit tests and create report
         run: npm test > testReport.txt
+        
+      - name: show report
+        run: cat testReport.txt
